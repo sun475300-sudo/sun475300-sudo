@@ -13,7 +13,7 @@ Click the picture to open the project site in your browser. No installation is n
 | 프로젝트 / Project | 한국어 | English |
 |---|---|---|
 | [swarm-drone-atc](https://github.com/sun475300-sudo/swarm-drone-atc) | 드론이 서로 부딪히지 않도록 순서와 길을 정해 주는 관제 시뮬레이터 | An air traffic control simulator that keeps drones from colliding |
-| [Drone-Soccer-Simulator](https://github.com/sun475300-sudo/Drone-Soccer-Simulator) | Windows에서 드론축구 조종을 연습하는 프로그램 | A Windows app for practising drone soccer |
+| [drone-soccer-simulator](https://github.com/sun475300-sudo/drone-soccer-simulator) | Windows에서 드론축구 조종을 연습하는 프로그램 | A Windows app for practising drone soccer |
 
 ## 게임 AI · Game AI
 
