@@ -25,7 +25,7 @@ Click the picture to open the project site in your browser. No installation is n
 
 | 프로젝트 / Project | 한국어 | English |
 |---|---|---|
-| [bosebot](https://github.com/sun475300-sudo/bosebot) | 보세전시장 관련 질문에 법령을 근거로 답하는 챗봇 | A chatbot that answers questions about bonded exhibition halls, based on Korean customs law |
+| [bonded-exhibition-chatbot](https://github.com/sun475300-sudo/bonded-exhibition-chatbot) | 보세전시장 관련 질문에 법령을 근거로 답하는 챗봇 | A chatbot that answers questions about bonded exhibition halls, based on Korean customs law |
 | [offis](https://github.com/sun475300-sudo/offis) | 역할이 다른 AI 직원에게 업무를 나눠 맡기는 픽셀 사무실 | A pixel-art office where AI workers with different roles share your tasks |
 | [AI-Training-Lab](https://github.com/sun475300-sudo/AI-Training-Lab) | AI가 피아노 건반을 익히는 과정을 눈으로 보는 실험 | An experiment that shows an AI learning piano keys |
 
