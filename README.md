@@ -19,7 +19,7 @@ Click the picture to open the project site in your browser. No installation is n
 
 | 프로젝트 / Project | 한국어 | English |
 |---|---|---|
-| [Swarm-control-in-sc2bot](https://github.com/sun475300-sudo/Swarm-control-in-sc2bot) | 스타크래프트 II에서 저그를 스스로 운영하는 봇 | A bot that plays Zerg in StarCraft II on its own |
+| [sc2-swarm-bot](https://github.com/sun475300-sudo/sc2-swarm-bot) | 스타크래프트 II에서 저그를 스스로 운영하는 봇 | A bot that plays Zerg in StarCraft II on its own |
 
 ## AI 도구와 실험 · AI tools and experiments
 
